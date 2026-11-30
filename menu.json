@@ -6,12 +6,12 @@
       "price": "$2.90-$4.95"
     },
     "Soup": {
-      "name": "Chicken Creole",
+      "name": "Cream of Broccoli",
       "description": "",
       "price": "$2.90-$3.85"
     },
     "Deli": {
-      "name": "Tofu Bahn Mi, Pickled Vegetables, Spicy Aioli",
+      "name": "Grilled Vegetable Wrap, Roast Garlic Puree",
       "description": "",
       "price": "$8.25"
     },
@@ -19,13 +19,13 @@
       "name": "Spinach, Mushroom, Caramelized Onion, Pesto, Flatbread/Cauliflower Crust",
       "description": "",
       "price": "$8.95",
-      "imageUrl": "assets/menu-generated/daily-2026w47-monday-plant-power.png"
+      "imageUrl": "assets/menu-generated/daily-2026w49-monday-plant-power.png"
     },
     "Action": {
-      "name": "Spaghetti, Broccoli Rabe, Cherry Tomatoes, Roasted Onion, Zucchini, Chicken, Parmesan",
+      "name": "Beef and Broccoli Stir-Fry, Steamed Rice",
       "description": "",
-      "price": "$12.95",
-      "imageUrl": "assets/menu-generated/daily-2026w47-monday-action.png"
+      "price": "$11.95",
+      "imageUrl": "assets/menu-generated/daily-2026w49-monday-action.png"
     }
   },
   "Tuesday": {
@@ -35,23 +35,23 @@
       "price": "$2.90-$4.95"
     },
     "Soup": {
-      "name": "Cream of Broccoli",
+      "name": "Lentil and Spinach",
       "description": "",
       "price": "$2.90-$3.85"
     },
     "Deli": {
-      "name": "Smoked Salmon, Capers, Cucumber, Red Onion, Cream Cheese, Dill",
+      "name": "Buffalo Chicken Wrap, Romaine, Blue Cheese",
       "description": "",
       "price": "$8.25"
     },
     "Carving": {
-      "name": "Buffalo Chicken Mac and Cheese",
+      "name": "Baked Penne Pasta, Three Cheeses, Spinach, Marinara, Sweet Italian Sausage",
       "description": "",
-      "price": "$11.95",
-      "imageUrl": "assets/menu-generated/daily-2026w47-tuesday-carving.png"
+      "price": "$10.95",
+      "imageUrl": "assets/menu-generated/daily-2026w49-tuesday-carving.png"
     },
     "Charred": {
-      "name": "Chicken, Bacon, Mozzarella Flatbread/Cauliflower Crust",
+      "name": "Chicken, Broccoli, Mozzarella Flatbread/Cauliflower Crust",
       "description": "",
       "price": "$8.95"
     },
@@ -83,10 +83,10 @@
       "price": "$8.95"
     },
     "Action": {
-      "name": "Sole a la Meuniere: Brown Butter, Lemon, Wild Rice Pilaf",
+      "name": "Lo Mein Noodles, Sauces, Chicken, Shrimp, Beef, Vegetables",
       "description": "",
-      "price": "$12.95",
-      "imageUrl": "assets/menu-generated/daily-2026w47-wednesday-action.png"
+      "price": "$11.95",
+      "imageUrl": "assets/menu-generated/daily-2026w49-wednesday-action.png"
     }
   },
   "Thursday": {
@@ -101,7 +101,7 @@
       "price": "$2.90-$3.85"
     },
     "Deli": {
-      "name": "Chicken Parmesan Sub",
+      "name": "Cubano: Ham, Pork, Swiss, Pickles, Mustard, Sub Roll",
       "description": "",
       "price": "$8.25"
     },
@@ -111,16 +111,16 @@
       "price": "$8.95"
     },
     "Carving": {
-      "name": "Pork Loin Roast, Sour Cherry/Cranberry Sauce, Sweet Potatoes, Zucchini",
+      "name": "Pot Roast, Mashed Potatoes, Mushrooms",
       "description": "",
       "price": "$11.95",
-      "imageUrl": "assets/menu-generated/daily-2026w47-thursday-carving.png"
+      "imageUrl": "assets/menu-generated/daily-2026w49-thursday-carving.png"
     },
     "Action": {
-      "name": "Chicken Vindaloo, Basmati Rice, Mango Chutney",
+      "name": "Green Coconut Chicken Curry, Basmati Rice, Sweet Cardamom Carrots",
       "description": "",
       "price": "$11.95",
-      "imageUrl": "assets/menu-generated/daily-2026w47-thursday-action.png"
+      "imageUrl": "assets/menu-generated/daily-2026w49-thursday-action.png"
     }
   },
   "Friday": {
@@ -145,10 +145,10 @@
       "price": "$8.95"
     },
     "Action": {
-      "name": "Grilled Swordfish and Vegetable Kabobs, Rice Pilaf",
+      "name": "Sweet Sesame Salmon Fillet, Jasmine Rice, Baby Bok Choy",
       "description": "",
       "price": "$12.95",
-      "imageUrl": "assets/menu-generated/daily-2026w47-friday-action.png"
+      "imageUrl": "assets/menu-generated/daily-2026w49-friday-action.png"
     }
   },
   "_generated": {
@@ -162,63 +162,63 @@
         {
           "category": "Plant Power",
           "name": "Spinach, Mushroom, Caramelized Onion, Pesto, Flatbread/Cauliflower Crust",
-          "imageUrl": "assets/menu-generated/daily-2026w47-monday-plant-power.png"
+          "imageUrl": "assets/menu-generated/daily-2026w49-monday-plant-power.png"
         },
         {
           "category": "Action",
-          "name": "Spaghetti, Broccoli Rabe, Cherry Tomatoes, Roasted Onion, Zucchini, Chicken, Parmesan",
-          "imageUrl": "assets/menu-generated/daily-2026w47-monday-action.png"
+          "name": "Beef and Broccoli Stir-Fry, Steamed Rice",
+          "imageUrl": "assets/menu-generated/daily-2026w49-monday-action.png"
         }
       ],
       "Tuesday": [
         {
           "category": "Carving",
-          "name": "Buffalo Chicken Mac and Cheese",
-          "imageUrl": "assets/menu-generated/daily-2026w47-tuesday-carving.png"
+          "name": "Baked Penne Pasta, Three Cheeses, Spinach, Marinara, Sweet Italian Sausage",
+          "imageUrl": "assets/menu-generated/daily-2026w49-tuesday-carving.png"
         },
         {
           "category": "Taco Tuesday",
           "name": "Taco Tuesday Bowl",
-          "imageUrl": "assets/menu-generated/daily-2026w47-tuesday-taco-tuesday.png"
+          "imageUrl": "assets/menu-generated/daily-2026w49-tuesday-taco-tuesday.png"
         }
       ],
       "Wednesday": [
         {
           "category": "Action",
-          "name": "Sole a la Meuniere: Brown Butter, Lemon, Wild Rice Pilaf",
-          "imageUrl": "assets/menu-generated/daily-2026w47-wednesday-action.png"
+          "name": "Lo Mein Noodles, Sauces, Chicken, Shrimp, Beef, Vegetables",
+          "imageUrl": "assets/menu-generated/daily-2026w49-wednesday-action.png"
         }
       ],
       "Thursday": [
         {
           "category": "Carving",
-          "name": "Pork Loin Roast, Sour Cherry/Cranberry Sauce, Sweet Potatoes, Zucchini",
-          "imageUrl": "assets/menu-generated/daily-2026w47-thursday-carving.png"
+          "name": "Pot Roast, Mashed Potatoes, Mushrooms",
+          "imageUrl": "assets/menu-generated/daily-2026w49-thursday-carving.png"
         },
         {
           "category": "Action",
-          "name": "Chicken Vindaloo, Basmati Rice, Mango Chutney",
-          "imageUrl": "assets/menu-generated/daily-2026w47-thursday-action.png"
+          "name": "Green Coconut Chicken Curry, Basmati Rice, Sweet Cardamom Carrots",
+          "imageUrl": "assets/menu-generated/daily-2026w49-thursday-action.png"
         }
       ],
       "Friday": [
         {
           "category": "Action",
-          "name": "Grilled Swordfish and Vegetable Kabobs, Rice Pilaf",
-          "imageUrl": "assets/menu-generated/daily-2026w47-friday-action.png"
+          "name": "Sweet Sesame Salmon Fillet, Jasmine Rice, Baby Bok Choy",
+          "imageUrl": "assets/menu-generated/daily-2026w49-friday-action.png"
         }
       ]
     },
     "weeklyHighlights": {
-      "Carving": "assets/menu-generated/weekly-2026w47-carving.png",
-      "Plant Power": "assets/menu-generated/weekly-2026w47-plant-power.png",
-      "Action": "assets/menu-generated/weekly-2026w47-action.png"
+      "Carving": "assets/menu-generated/weekly-2026w49-carving.png",
+      "Plant Power": "assets/menu-generated/weekly-2026w49-plant-power.png",
+      "Action": "assets/menu-generated/weekly-2026w49-action.png"
     },
     "sourceUrl": "https://cafe.sebastians.com/sebclients/3130alewife.jpg",
     "sourceType": "image/jpeg",
-    "sourceHash": "b35200e1a678c42a6388f6ee60f326a132a93f24933f0a41267c09c155fab059",
-    "sourceFetchedAt": "2026-11-16T14:52:47Z",
+    "sourceHash": "8a98acfc242e4970f42736fa2aa3dea0cb1a2fe9ad90b0246518f7352d1551c8",
+    "sourceFetchedAt": "2026-11-30T14:50:09Z",
     "extractionModel": "codex-multimodal",
-    "updatedAt": "2026-11-16T14:52:47Z"
+    "updatedAt": "2026-11-30T14:50:09Z"
   }
 }
