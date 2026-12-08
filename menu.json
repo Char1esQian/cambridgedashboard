@@ -6,12 +6,12 @@
       "price": "$2.90-$4.95"
     },
     "Soup": {
-      "name": "Cream of Broccoli",
+      "name": "Sweet and Sour, Tofu, Mushrooms, Scallion",
       "description": "",
       "price": "$2.90-$3.85"
     },
     "Deli": {
-      "name": "Grilled Vegetable Wrap, Roast Garlic Puree",
+      "name": "Tofu Bahn Mi, Pickled Vegetables, Spicy Aioli",
       "description": "",
       "price": "$8.25"
     },
@@ -19,13 +19,13 @@
       "name": "Spinach, Mushroom, Caramelized Onion, Pesto, Flatbread/Cauliflower Crust",
       "description": "",
       "price": "$8.95",
-      "imageUrl": "assets/menu-generated/daily-2026w49-monday-plant-power.png"
+      "imageUrl": "assets/menu-generated/daily-2026w50-monday-plant-power.png"
     },
     "Action": {
-      "name": "Beef and Broccoli Stir-Fry, Steamed Rice",
+      "name": "Wing Bar: Chicken Wings, Sauces, Potato Salad, Carrots and Celery, Blue Cheese Dressing",
       "description": "",
       "price": "$11.95",
-      "imageUrl": "assets/menu-generated/daily-2026w49-monday-action.png"
+      "imageUrl": "assets/menu-generated/daily-2026w50-monday-action.png"
     }
   },
   "Tuesday": {
@@ -35,20 +35,20 @@
       "price": "$2.90-$4.95"
     },
     "Soup": {
-      "name": "Lentil and Spinach",
+      "name": "Cream of Mushroom",
       "description": "",
       "price": "$2.90-$3.85"
     },
     "Deli": {
-      "name": "Buffalo Chicken Wrap, Romaine, Blue Cheese",
+      "name": "Buffalo Chicken Wrap",
       "description": "",
       "price": "$8.25"
     },
     "Carving": {
-      "name": "Baked Penne Pasta, Three Cheeses, Spinach, Marinara, Sweet Italian Sausage",
+      "name": "Manicotti, Ricotta and Parmesan Filling, Marinara Sauce, Sweet Italian Sausage",
       "description": "",
       "price": "$10.95",
-      "imageUrl": "assets/menu-generated/daily-2026w49-tuesday-carving.png"
+      "imageUrl": "assets/menu-generated/daily-2026w50-tuesday-carving.png"
     },
     "Charred": {
       "name": "Chicken, Broccoli, Mozzarella Flatbread/Cauliflower Crust",
@@ -56,47 +56,20 @@
       "price": "$8.95"
     },
     "Action": {
-      "name": "Taco Tuesday, Chicken, Beef, Assorted Toppings, Tortillas",
+      "name": "Taco Tuesday, Chicken, Beef, Assorted Toppings, Choice of Taco Bowl or Tortillas",
       "description": "",
       "price": "$11.95"
     }
   },
-  "Wednesday": {
-    "Breakfast": {
-      "name": "Egg, Sausage, Cheddar, Croissant",
-      "description": "",
-      "price": "$2.90-$4.95"
-    },
-    "Soup": {
-      "name": "Vegan Minestrone",
-      "description": "",
-      "price": "$2.90-$3.85"
-    },
-    "Deli": {
-      "name": "Portabello Mushroom, Balsamic Glaze, Mozzarella, Tomato",
-      "description": "",
-      "price": "$8.25"
-    },
-    "Charred": {
-      "name": "Hawaiian: Ham, Pineapple Flatbread/Cauliflower Crust",
-      "description": "",
-      "price": "$8.95"
-    },
-    "Action": {
-      "name": "Lo Mein Noodles, Sauces, Chicken, Shrimp, Beef, Vegetables",
-      "description": "",
-      "price": "$11.95",
-      "imageUrl": "assets/menu-generated/daily-2026w49-wednesday-action.png"
-    }
-  },
+  "Wednesday": {},
   "Thursday": {
     "Breakfast": {
-      "name": "Egg, American, Bulkie Roll",
+      "name": "Egg, American, Bagel",
       "description": "",
       "price": "$2.90-$4.95"
     },
     "Soup": {
-      "name": "Spicy Bean and Corn",
+      "name": "Chicken and Andouille Gumbo",
       "description": "",
       "price": "$2.90-$3.85"
     },
@@ -111,21 +84,21 @@
       "price": "$8.95"
     },
     "Carving": {
-      "name": "Pot Roast, Mashed Potatoes, Mushrooms",
+      "name": "Strata (Savory Bread Pudding), Mushrooms, Leeks, Goat Cheese",
       "description": "",
-      "price": "$11.95",
-      "imageUrl": "assets/menu-generated/daily-2026w49-thursday-carving.png"
+      "price": "$9.95",
+      "imageUrl": "assets/menu-generated/daily-2026w50-thursday-carving.png"
     },
     "Action": {
-      "name": "Green Coconut Chicken Curry, Basmati Rice, Sweet Cardamom Carrots",
+      "name": "Jerk Chicken, Rasta Pasta, Spiced Sweet Pepper Cream",
       "description": "",
       "price": "$11.95",
-      "imageUrl": "assets/menu-generated/daily-2026w49-thursday-action.png"
+      "imageUrl": "assets/menu-generated/daily-2026w50-thursday-action.png"
     }
   },
   "Friday": {
     "Breakfast": {
-      "name": "Ham, Egg, Swiss, Croissant",
+      "name": "Ham, Egg, Cheddar, Bulkie Roll",
       "description": "",
       "price": "$2.90-$4.95"
     },
@@ -145,80 +118,85 @@
       "price": "$8.95"
     },
     "Action": {
-      "name": "Sweet Sesame Salmon Fillet, Jasmine Rice, Baby Bok Choy",
+      "name": "Fish of the Day, Chef's Accompaniments",
       "description": "",
       "price": "$12.95",
-      "imageUrl": "assets/menu-generated/daily-2026w49-friday-action.png"
+      "imageUrl": "assets/menu-generated/daily-2026w50-friday-action.png"
     }
   },
   "_generated": {
+    "closedDays": {
+      "Wednesday": {
+        "message": "Holiday Party in the Cafe 11:30-1:30"
+      }
+    },
     "priorityOrder": [
       "Carving",
       "Plant Power",
       "Action"
     ],
+    "sourceUrl": "https://cafe.sebastians.com/sebclients/3130alewife.jpg",
+    "sourceType": "image/jpeg",
+    "sourceHash": "190afd4d1400fc15753913865deee754cb4f464c868d8ab9f909a1a9f843bb89",
+    "extractionModel": "codex-multimodal",
     "dailyHighlights": {
       "Monday": [
         {
           "category": "Plant Power",
           "name": "Spinach, Mushroom, Caramelized Onion, Pesto, Flatbread/Cauliflower Crust",
-          "imageUrl": "assets/menu-generated/daily-2026w49-monday-plant-power.png"
+          "imageUrl": "assets/menu-generated/daily-2026w50-monday-plant-power.png"
         },
         {
           "category": "Action",
-          "name": "Beef and Broccoli Stir-Fry, Steamed Rice",
-          "imageUrl": "assets/menu-generated/daily-2026w49-monday-action.png"
+          "name": "Wing Bar: Chicken Wings, Sauces, Potato Salad, Carrots and Celery, Blue Cheese Dressing",
+          "imageUrl": "assets/menu-generated/daily-2026w50-monday-action.png"
         }
       ],
       "Tuesday": [
         {
           "category": "Carving",
-          "name": "Baked Penne Pasta, Three Cheeses, Spinach, Marinara, Sweet Italian Sausage",
-          "imageUrl": "assets/menu-generated/daily-2026w49-tuesday-carving.png"
+          "name": "Manicotti, Ricotta and Parmesan Filling, Marinara Sauce, Sweet Italian Sausage",
+          "imageUrl": "assets/menu-generated/daily-2026w50-tuesday-carving.png"
         },
         {
           "category": "Taco Tuesday",
           "name": "Taco Tuesday Bowl",
-          "imageUrl": "assets/menu-generated/daily-2026w49-tuesday-taco-tuesday.png"
+          "imageUrl": "assets/menu-generated/daily-2026w50-tuesday-taco-tuesday.png"
         }
       ],
       "Wednesday": [
         {
-          "category": "Action",
-          "name": "Lo Mein Noodles, Sauces, Chicken, Shrimp, Beef, Vegetables",
-          "imageUrl": "assets/menu-generated/daily-2026w49-wednesday-action.png"
+          "category": "No menu",
+          "name": "Holiday Party in the Cafe 11:30-1:30",
+          "imageUrl": "assets/menu-no-menu-charles-shiba.png"
         }
       ],
       "Thursday": [
         {
           "category": "Carving",
-          "name": "Pot Roast, Mashed Potatoes, Mushrooms",
-          "imageUrl": "assets/menu-generated/daily-2026w49-thursday-carving.png"
+          "name": "Strata (Savory Bread Pudding), Mushrooms, Leeks, Goat Cheese",
+          "imageUrl": "assets/menu-generated/daily-2026w50-thursday-carving.png"
         },
         {
           "category": "Action",
-          "name": "Green Coconut Chicken Curry, Basmati Rice, Sweet Cardamom Carrots",
-          "imageUrl": "assets/menu-generated/daily-2026w49-thursday-action.png"
+          "name": "Jerk Chicken, Rasta Pasta, Spiced Sweet Pepper Cream",
+          "imageUrl": "assets/menu-generated/daily-2026w50-thursday-action.png"
         }
       ],
       "Friday": [
         {
           "category": "Action",
-          "name": "Sweet Sesame Salmon Fillet, Jasmine Rice, Baby Bok Choy",
-          "imageUrl": "assets/menu-generated/daily-2026w49-friday-action.png"
+          "name": "Fish of the Day, Chef's Accompaniments",
+          "imageUrl": "assets/menu-generated/daily-2026w50-friday-action.png"
         }
       ]
     },
     "weeklyHighlights": {
-      "Carving": "assets/menu-generated/weekly-2026w49-carving.png",
-      "Plant Power": "assets/menu-generated/weekly-2026w49-plant-power.png",
-      "Action": "assets/menu-generated/weekly-2026w49-action.png"
+      "Carving": "assets/menu-generated/weekly-2026w50-carving.png",
+      "Plant Power": "assets/menu-generated/weekly-2026w50-plant-power.png",
+      "Action": "assets/menu-generated/weekly-2026w50-action.png"
     },
-    "sourceUrl": "https://cafe.sebastians.com/sebclients/3130alewife.jpg",
-    "sourceType": "image/jpeg",
-    "sourceHash": "8a98acfc242e4970f42736fa2aa3dea0cb1a2fe9ad90b0246518f7352d1551c8",
-    "sourceFetchedAt": "2026-11-30T14:50:09Z",
-    "extractionModel": "codex-multimodal",
-    "updatedAt": "2026-11-30T14:50:09Z"
+    "sourceFetchedAt": "2026-12-08T16:00:50.629970Z",
+    "updatedAt": "2026-12-08T16:00:50.629970Z"
   }
 }
