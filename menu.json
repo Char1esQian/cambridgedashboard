@@ -93,7 +93,7 @@
       "name": "Jerk Chicken, Rasta Pasta, Spiced Sweet Pepper Cream",
       "description": "",
       "price": "$11.95",
-      "imageUrl": "assets/menu-generated/daily-2026w50-thursday-action.png"
+      "imageUrl": "assets/menu-generated/daily-2026w50-thursday-action-v2.png"
     }
   },
   "Friday": {
@@ -180,7 +180,7 @@
         {
           "category": "Action",
           "name": "Jerk Chicken, Rasta Pasta, Spiced Sweet Pepper Cream",
-          "imageUrl": "assets/menu-generated/daily-2026w50-thursday-action.png"
+          "imageUrl": "assets/menu-generated/daily-2026w50-thursday-action-v2.png"
         }
       ],
       "Friday": [
@@ -197,6 +197,6 @@
       "Action": "assets/menu-generated/weekly-2026w50-action.png"
     },
     "sourceFetchedAt": "2026-12-08T16:00:50.629970Z",
-    "updatedAt": "2026-12-08T16:00:50.629970Z"
+    "updatedAt": "2026-12-08T16:16:43.170544Z"
   }
 }
