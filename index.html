@@ -4381,7 +4381,11 @@
           : null;
         const message = closedDay && closedDay.message ? closedDay.message : `No menu for ${day}`;
         document.getElementById("menuContent").innerHTML = `<span class="loading">${escapeHtml(message)}</span>`;
-        updateMenuActionItem([]);
+        updateMenuActionItem([{
+          category: "No menu",
+          name: message,
+          imageUrl: "assets/menu-no-menu-charles-shiba.png"
+        }]);
         setMenuImageStatus(message, false);
         return;
       }

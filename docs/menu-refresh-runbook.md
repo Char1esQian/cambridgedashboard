@@ -5,9 +5,10 @@ This runbook supplements `scripts/update_menu.py` and the Codex automation. The 
 ## Source and extraction
 
 1. Resolve the direct PDF, JPEG, or PNG currently linked from the canonical Alewife menu page. Never reuse a prior weekly URL without rediscovering the live link first.
-2. Confirm the visible heading is for the current `America/New_York` week and that Monday through Friday are complete.
-3. Stop without changes when the source is stale, incomplete, unavailable, or unchanged from `sourceHash`.
+2. Confirm the visible heading is for the current `America/New_York` week. Publish available weekdays even when individual days are missing, closed, or event-only.
+3. Stop without changes when the entire source is stale, unavailable, or unchanged from the published `sourceHash`.
 4. Perform one Codex multimodal extraction for the whole source. Do not call Gemini or another external LLM during the scheduled refresh.
+5. Represent unavailable weekdays with an empty day object. Preserve any closure/event wording in `_generated.closedDays[day].message` and use `assets/menu-no-menu-charles-shiba.png` for that day's daily highlight. Display the explanation as text above the Shiba image. Use `No menu for <day>` when the source provides no notice. Keep available menu entries and prices as printed.
 
 ## Images
 
@@ -16,6 +17,7 @@ This runbook supplements `scripts/update_menu.py` and the Codex automation. The 
 2. Resolve the item archive slug before generation. Reuse approved archive images and the fixed Taco Tuesday reference; generate only genuine cache misses.
 3. Use the ordinary office-cafeteria style in `FOOD_PHOTO_PROMPT_TEMPLATE`: realistic but modest portions, slightly uneven staff plating, practical lighting, and no fine-dining or advertising polish.
 4. Inspect each new image before approval. Reject unrelated dishes, illustrations, text or logos, malformed packaging, unsafe-looking food, dimensions below 1024 pixels on an intended axis, and suspiciously small files.
+5. Reuse the approved Charles Shiba image for unavailable days. It is an intentional fallback, exempt from food-photo and generated-image requirements. Preserve its original bytes.
 
 ## Binary-safe publication
 
@@ -38,7 +40,7 @@ Large image bytes must not pass through terminal output, captured shell base64, 
 ## Minimum checks
 
 - `python -m py_compile scripts/update_menu.py`
-- Valid JSON and complete Monday-Friday structures
+- Valid JSON and all five weekday structures, including explicit unavailable days with the Charles Shiba highlight
 - Referenced file existence and image decoding
 - Expected versus unexpected duplicate hashes
 - Local-to-remote binary manifest equality

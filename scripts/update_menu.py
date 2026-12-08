@@ -622,6 +622,12 @@ def generate_daily_highlights(menu_data: dict, assets_dir: Path, week_key: str, 
     for day in days_to_generate:
         day_menu = menu_data.get(day)
         if not isinstance(day_menu, dict) or not day_menu:
+            notice = menu_data.get("_generated", {}).get("closedDays", {}).get(day, {})
+            generated[day] = [{
+                "category": "No menu",
+                "name": notice.get("message") or f"No menu for {day}",
+                "imageUrl": "assets/menu-no-menu-charles-shiba.png",
+            }]
             continue
         if day == "Tuesday":
             generated[day] = []
